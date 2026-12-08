@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "sqlite-lite"
+version = "1.0.0"
+description = "A zero-dependency SQL engine subset in pure Python: lexer, recursive-descent parser, executor, hash indexes, transactions, JSON persistence."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "sqlite-lite contributors" }]
+keywords = ["sql", "database", "parser", "sqlite", "education"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Database :: Database Engines/Servers",
+]
+
+[project.optional-dependencies]
+# Intentionally empty: zero runtime dependencies.
+
+[tool.setuptools.packages.find]
+where = ["src"]
